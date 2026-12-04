@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.scene').forEach(s=>s.hidden=s.id!==b.dataset.next);window.scrollTo(0,0);document.querySelector('#'+b.dataset.next+' button').focus({preventScroll:true})}));
